@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>polytropo.ch</title>
+  <meta name="description" content="polytropo.ch — a small private corner of the web.">
+  <link rel="icon" href="data:,">
+  <style>
+    :root {
+      --bg: #fafafa;
+      --fg: #1a1a1a;
+      --muted: #666;
+      --accent: #2563eb;
+      --card: #ffffff;
+      --border: #e5e5e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #121212;
+        --fg: #e8e8e8;
+        --muted: #9a9a9a;
+        --accent: #7aa2f7;
+        --card: #1c1c1c;
+        --border: #2c2c2c;
+      }
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--fg);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 34rem;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 2.5rem;
+    }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+    h1 .tld { color: var(--accent); }
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 1.5rem;
+    }
+    p { margin-bottom: 1rem; }
+    ul {
+      list-style: none;
+      margin-top: 1.25rem;
+      border-top: 1px solid var(--border);
+    }
+    li { border-bottom: 1px solid var(--border); }
+    a {
+      display: block;
+      padding: 0.75rem 0.25rem;
+      color: var(--fg);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    a:hover { color: var(--accent); }
+    a .arrow { float: right; color: var(--muted); }
+    footer {
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>polytropo<span class="tld">.ch</span></h1>
+    <p class="subtitle">A small private corner of the web.</p>
+
+    <p>Hello! This is my personal space on the internet.
+    Nothing much here yet &mdash; just a place for private stuff,
+    experiments, and things I want to keep online.</p>
+
+    <!-- Edit or remove these links as you like -->
+    <ul>
+      <li><a href="#">Some private thing <span class="arrow">&rarr;</span></a></li>
+      <li><a href="#">Another thing <span class="arrow">&rarr;</span></a></li>
+    </ul>
+
+    <footer>&copy; 2025 polytropo.ch</footer>
+  </main>
+</body>
+</html>

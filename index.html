@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>polytropo.ch</title>
-  <meta name="description" content="polytropo.ch — a small private corner of the web.">
+  <title>polytropo.ch — small self-hosted tools</title>
+  <meta name="description" content="polytropo.ch — a small lab of self-hosted personal projects.">
   <link rel="icon" href="data:,">
   <style>
     :root {
@@ -14,6 +14,10 @@
       --accent: #2563eb;
       --card: #ffffff;
       --border: #e5e5e5;
+      --live: #15803d;
+      --live-bg: #dcfce7;
+      --soon: #92400e;
+      --soon-bg: #fef3c7;
     }
     @media (prefers-color-scheme: dark) {
       :root {
@@ -23,6 +27,10 @@
         --accent: #7aa2f7;
         --card: #1c1c1c;
         --border: #2c2c2c;
+        --live: #4ade80;
+        --live-bg: #14532d;
+        --soon: #fbbf24;
+        --soon-bg: #451a03;
       }
     }
     * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -38,7 +46,7 @@
       line-height: 1.6;
     }
     main {
-      max-width: 34rem;
+      max-width: 36rem;
       width: 100%;
       background: var(--card);
       border: 1px solid var(--border);
@@ -54,48 +62,95 @@
     .subtitle {
       color: var(--muted);
       font-size: 0.95rem;
-      margin-bottom: 1.5rem;
+      margin-bottom: 1.75rem;
     }
-    p { margin-bottom: 1rem; }
-    ul {
-      list-style: none;
-      margin-top: 1.25rem;
+    .project {
+      padding: 1.25rem 0;
       border-top: 1px solid var(--border);
     }
-    li { border-bottom: 1px solid var(--border); }
-    a {
-      display: block;
-      padding: 0.75rem 0.25rem;
+    .project:last-of-type { border-bottom: 1px solid var(--border); }
+    .project-head {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      margin-bottom: 0.35rem;
+    }
+    .project h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+    }
+    .badge {
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 0.1rem 0.5rem;
+      border-radius: 999px;
+    }
+    .badge.live { color: var(--live); background: var(--live-bg); }
+    .badge.soon { color: var(--soon); background: var(--soon-bg); }
+    .project p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+    .project a {
+      font-size: 0.92rem;
       color: var(--fg);
       text-decoration: none;
-      transition: color 0.15s;
     }
-    a:hover { color: var(--accent); }
-    a .arrow { float: right; color: var(--muted); }
+    .project a:hover { color: var(--accent); }
+    .project a .arrow { color: var(--muted); }
     footer {
-      margin-top: 1.5rem;
+      margin-top: 1.75rem;
       font-size: 0.8rem;
       color: var(--muted);
       text-align: center;
     }
+    footer a { color: var(--muted); }
+    footer a:hover { color: var(--accent); }
   </style>
 </head>
 <body>
   <main>
     <h1>polytropo<span class="tld">.ch</span></h1>
-    <p class="subtitle">A small private corner of the web.</p>
+    <p class="subtitle">A small lab of self-hosted personal projects.<br>Code stays private, the apps run on chch.casa.</p>
 
-    <p>Hello! This is my personal space on the internet.
-    Nothing much here yet &mdash; just a place for private stuff,
-    experiments, and things I want to keep online.</p>
+    <section class="project">
+      <div class="project-head">
+        <h2>bocka</h2>
+        <span class="badge live">live</span>
+      </div>
+      <p>Personal planner &amp; training coach &mdash; day timeline, calendar, habits,
+      Strava-driven training plans and a Mistral-powered assistant.
+      <em>(Swedish <q>bocka av</q> = tick off.)</em></p>
+      <a href="https://bocka.chch.casa">bocka.chch.casa <span class="arrow">&rarr;</span></a>
+    </section>
 
-    <!-- Edit or remove these links as you like -->
-    <ul>
-      <li><a href="#">Some private thing <span class="arrow">&rarr;</span></a></li>
-      <li><a href="#">Another thing <span class="arrow">&rarr;</span></a></li>
-    </ul>
+    <section class="project">
+      <div class="project-head">
+        <h2>bongata</h2>
+        <span class="badge live">live</span>
+      </div>
+      <p>Lean, self-hosted music recommendations built from last.fm scrobbles.
+      Stdlib-only Python, one SQLite file. <em>(Finnish slang: to spot.)</em></p>
+      <a href="https://bongata.chch.casa">bongata.chch.casa <span class="arrow">&rarr;</span></a>
+    </section>
 
-    <footer>&copy; 2025 polytropo.ch</footer>
+    <section class="project">
+      <div class="project-head">
+        <h2>ymmy</h2>
+        <span class="badge soon">rebuilding</span>
+      </div>
+      <p>A language learning app that turns real news into CEFR-levelled reading
+      material &mdash; Finnish, German, Danish, with an LLM pipeline for
+      simplification and vocabulary notes.</p>
+      <a href="https://github.com/polytropoX">github.com/polytropoX <span class="arrow">&rarr;</span></a>
+    </section>
+
+    <footer>
+      &copy; 2026 polytropo.ch &middot; <a href="https://github.com/polytropoX">github.com/polytropoX</a>
+    </footer>
   </main>
 </body>
 </html>
